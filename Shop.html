@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <header class="header">
+  <div class="logo">
+    <img src="Images/MYK logo white.png" alt="MYK Mart logo" onclick="location.href='index.html'">
+  </div>
+
+
+  <nav class="menu">
+    <a href="#" onclick="location.href='index.html'">Home</a>
+    <a href="#">Products</a>
+    <a href="" onclick="contact()">Contact</a>
+    <a href="login.html" id="loginLink">Login / SignUp</a>
+    <a href="#" id="userName" style="display:none;"></a>
+    <a href="#" id="logoutLink" style="display:none;">Logout</a>
+  </nav>
+
+
+  <div class="cart-img">
+    <p class="cart-icon" >🛒</p>
+    <span class="cart-count">2</span>
+  </div>
+
+</header>
+
+<section class="products-page">
+  
+  <div class="categories">
+    <h2>Categories </h2><br>
+    <!-- <button class="category active">Electronics</button>
+    <button class="category">Men's Clothing</button>
+    <button class="category">Women's Clothing</button>
+    <button class="category">Jewelry</button>  -->
+  </div>
+
+  
+  <div class="products-grid">
+
+    <!-- <div class="product-card">
+      <img src="" alt="">
+      <h3>Product Name</h3>
+      <p class="price">$99.99</p>
+      <div class="product-actions">
+      <button>View Product</button>
+      <button>Add To Cart</button>
+      </div>
+    </div> -->
+
+  </div>
+
+</section>
+
+<!-- CART SHOW -->
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h2>Cart Items</h2>
+    <button class="close-cart" onclick="closeCart()">✕</button>
+  </div>
+
+    <section class="cart-list">
+  <!-- <div class="cart-item">
+                <img src="" alt="">
+                <h4>Name </h4>
+                <p ><b>Price :</b></p>
+                <p><b>Qty : </b></p>
+                <p><b>Total : </b></p>
+                <button >Delete Item</button>  <br>
+                <button >Add 1<h4>+</h4></button> <br>
+                <button ><h4>-</h4> Remove 1</button>
+  </div> -->
+</section>
+ 
+
+  <div class="cart-footer">
+    <h3>Total: <span class="grandTotal">$0.00</span></h3>
+    <button class="checkout-btn" onclick="checkout()">Checkout</button>
+  </div>
+</aside>
+
+
+<footer class="site-footer">
+  <div class="footer-container">
+
+  
+    <div class="footer-column">
+      <img src="Images/MYK logo black.png" alt="">
+    </div>
+
+    
+    <div class="footer-column">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="Shop.html">Shop</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#" onclick="contact()">Contact</a></li>
+      </ul>
+    </div>
+
+    
+    <div class="footer-column">
+      <h4>Customer Service</h4>
+      <ul>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Shipping & Returns</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+      </ul>
+    </div>
+
+  
+    <div class="footer-column">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="#"> <img src="Images/facebook.png" alt="Facebook"></a>
+        <a href="#"><img src="Images/instagram.png" alt="Instagram"></a>
+        <a href="#"><img src="Images/twitter.png" alt="Twitter"></a>
+        <a href="#"><img src="Images/whatsapp.png" alt="Whatsapp"></a>
+      </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 MYK Mart. All rights reserved.</p>
+  </div>
+</footer>
+
+
+<script src="scrip.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+Some basic css used everywhere:
+
+display: flex
+justify-content
+align-items
+gap
+margin-left: auto
+position: relative / absolute
+box-sizing: border-box
+max-width
+border-radius
+box-shadow
+@media
+
+<-------------------------------------->
+
+
+
+
+
+style=".cart {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 300px;
+    height: 100vh;
+    background: white;
+    box-shadow: 4px 0 15px rgba(0,0,0,0.2);
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.cart.open {
+    right: 0;
+};
+
+
+<---------------------Login Extra Work--------->
+
+1- Duplicate this page → make Signup page
+2- Later connect it with FakeStoreAPI login
+3- Add redirect to Cart / Checkout
+
+If you want, next I can:
+
+Convert this into Signup page
+
+Review your login UI
+
+Add simple error text UI
+
+
+
